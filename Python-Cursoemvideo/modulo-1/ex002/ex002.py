@@ -1,0 +1,1 @@
+print('Bem vindo,', input('Escreva seu nome:') +'!')
